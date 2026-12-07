@@ -1,0 +1,20 @@
+# Exclude datasets and documents
+/Raw CMS files/
+/Clean Files/
+/documents/
+
+# Exclude ZIP archives
+*.zip
+
+# Exclude PowerPoint presentations
+*.ppt
+*.pptx
+
+# Exclude Word documents
+*.doc
+*.docx
+
+# Exclude temporary files
+~$*
+Thumbs.db
+.DS_Store
